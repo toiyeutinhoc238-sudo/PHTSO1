@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phiếu Học Tập Số 1 - Tin Học 4</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Quicksand:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Nunito', sans-serif;
+            background-color: #f0f9ff;
+            color: #334155;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        h1,
+        h2,
+        h3,
+        .heading-font {
+            font-family: 'Quicksand', sans-serif;
+        }
+
+        .a4-container {
+            width: 210mm;
+            min-height: 297mm;
+            margin: 2rem auto;
+            background: white;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .dotted-line {
+            border-bottom: 2px dotted #94a3b8;
+            display: inline-block;
+            min-width: 200px;
+        }
+
+        /* Print Styles */
+        @media print {
+            body {
+                background: white;
+                margin: 0;
+                padding: 0;
+            }
+
+            .a4-container {
+                width: 100%;
+                min-height: auto;
+                margin: 0;
+                box-shadow: none;
+                border: none !important;
+            }
+
+            .no-print {
+                display: none !important;
+            }
+        }
+
+        @media print {
+            .page-break {
+                page-break-before: always;
+                /* Lệnh ép nhảy sang trang mới */
+            }
+        }
+
+        .bg-pattern {
+            background-image: radial-gradient(#bae6fd 20%, transparent 20%), radial-gradient(#bae6fd 20%, transparent 20%);
+            background-color: #ffffff;
+            background-position: 0 0, 10px 10px;
+            background-size: 20px 20px;
+            opacity: 0.4;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 0;
+        }
+    </style>
+</head>
+
+<body class="py-8">
+
+    <div class="text-center mb-6 no-print">
+        <button onclick="window.print()"
+            class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-3 px-6 rounded-full shadow-lg transition transform hover:scale-105 flex items-center justify-center mx-auto gap-2">
+            <i class="fas fa-print"></i> In Phiếu / Lưu PDF
+        </button>
+        <p class="text-sm text-gray-500 mt-2">Gợi ý: Chọn khổ giấy A4, chế độ in màu (Background graphics) để phiếu đẹp
+            nhất nhé!</p>
+    </div>
+
+    <div class="a4-container border-8 border-sky-200 rounded-3xl p-10 z-10 relative bg-white">
+        <div class="relative z-10">
+
+            <div class="flex justify-between items-start mb-6">
+                <div class="space-y-2 font-semibold text-lg">
+                    <p>TRƯỜNG: <span class="dotted-line" style="min-width: 250px;"></span></p>
+                    <p>LỚP: <span class="dotted-line" style="min-width: 100px;"></span></p>
+                </div>
+                <div class="space-y-2 font-semibold text-lg">
+                    <p>HỌ VÀ TÊN: <span class="dotted-line" style="min-width: 300px;"></span></p>
+                </div>
+            </div>
+
+            <div class="text-center mb-8 bg-sky-50 py-4 rounded-2xl border-2 border-sky-300 relative">
+                <div class="absolute -top-6 -left-4 text-5xl text-yellow-400 transform -rotate-12"><i
+                        class="fas fa-star"></i></div>
+                <div class="absolute -bottom-4 -right-4 text-5xl text-red-400 transform rotate-12"><i
+                        class="fas fa-rocket"></i></div>
+
+                <h1 class="text-4xl font-extrabold text-sky-600 mb-2 tracking-wide uppercase">Phiếu Học Tập Số 1</h1>
+                <h2 class="text-2xl font-bold text-orange-500 mb-2">Chủ đề 5: Ứng Dụng Tin Học</h2>
+                <p class="text-sky-700 font-semibold italic text-lg">Mục tiêu: Ôn tập phần mềm trình chiếu, định dạng
+                    văn bản và hiệu ứng.</p>
+            </div>
+
+            <div class="mb-8">
+                <div class="flex items-center gap-3 mb-4">
+                    <span
+                        class="bg-orange-500 text-white rounded-full w-10 h-10 flex items-center justify-center text-xl font-bold heading-font">I</span>
+                    <h3 class="text-2xl font-bold text-orange-600 heading-font uppercase">Trắc Nghiệm Khoanh Tròn</h3>
+                </div>
+                <p class="italic text-gray-600 mb-4 font-semibold"><i
+                        class="fas fa-pencil-alt text-yellow-500 mr-2"></i>Em hãy khoanh tròn vào chữ cái trước câu trả
+                    lời đúng nhất nhé! (5 điểm)</p>
+
+                <div class="space-y-4">
+                    <div class="bg-orange-50 p-4 rounded-xl border border-orange-200">
+                        <p class="font-bold text-lg mb-2">Câu 1: Để gõ được tiếng Việt trên máy tính, em cần sử dụng
+                            phần mềm nào dưới đây?</p>
+                        <div class="grid grid-cols-2 gap-2 pl-4">
+                            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="q1"
+                                    class="w-5 h-5 text-orange-500"><span class="font-medium">A. Phần mềm soạn thảo
+                                    Word.</span></label>
+                            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="q1"
+                                    class="w-5 h-5 text-orange-500"><span class="font-medium">B. Phần mềm gõ tiếng Việt
+                                    (Unikey).</span></label>
+                            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="q1"
+                                    class="w-5 h-5 text-orange-500"><span class="font-medium">C. Phần mềm
+                                    PowerPoint.</span></label>
+                            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="q1"
+                                    class="w-5 h-5 text-orange-500"><span class="font-medium">D. Phần mềm vẽ
+                                    Paint.</span></label>
+                        </div>
+                    </div>
+                    <div class="bg-sky-50 p-4 rounded-xl border border-sky-200">
+                        <p class="font-bold text-lg mb-2">Câu 2: Nếu sử dụng kiểu gõ Telex, để gõ được từ "quê hương",
+                            em sẽ gõ dãy phím nào?</p>
+                        <div class="grid grid-cols-2 gap-2 pl-4">
+                            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="q2"
+                                    class="w-5 h-5 text-sky-500"><span class="font-medium">A. que huong</span></label>
+                            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="q2"
+                                    class="w-5 h-5 text-sky-500"><span class="font-medium">B. quee
+                                    huwowng</span></label>
+                            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="q2"
+                                    class="w-5 h-5 text-sky-500"><span class="font-medium">C. que huwowng</span></label>
+                            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="q2"
+                                    class="w-5 h-5 text-sky-500"><span class="font-medium">D. quee huowng</span></label>
+                        </div>
+                    </div>
+                    <div class="bg-green-50 p-4 rounded-xl border border-green-200">
+                        <p class="font-bold text-lg mb-2">Câu 3: Để làm cho chữ in đậm, em chọn phần văn bản rồi nháy
+                            chuột vào nút lệnh nào?</p>
+                        <div class="grid grid-cols-4 gap-2 pl-4">
+                            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="q3"
+                                    class="w-5 h-5 text-green-500"><span class="font-bold italic">A. Nút
+                                    I</span></label>
+                            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="q3"
+                                    class="w-5 h-5 text-green-500"><span class="font-bold underline">B. Nút
+                                    U</span></label>
+                            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="q3"
+                                    class="w-5 h-5 text-green-500"><span class="font-extrabold">C. Nút B</span></label>
+                            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="q3"
+                                    class="w-5 h-5 text-green-500"><span class="font-bold line-through">D. Nút
+                                    S</span></label>
+                        </div>
+                    </div>
+                    <div class="bg-purple-50 p-4 rounded-xl border border-purple-200">
+                        <p class="font-bold text-lg mb-2">Câu 4: Hiệu ứng chuyển trang (Transition) trong phần mềm trình
+                            chiếu là gì?</p>
+                        <div class="grid grid-cols-1 gap-2 pl-4">
+                            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="q4"
+                                    class="w-5 h-5 text-purple-500"><span class="font-medium">A. Cách thức một trang
+                                    chiếu xuất hiện khi trình chiếu.</span></label>
+                            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="q4"
+                                    class="w-5 h-5 text-purple-500"><span class="font-medium">B. Cách thức thay đổi màu
+                                    sắc của chữ.</span></label>
+                            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="q4"
+                                    class="w-5 h-5 text-purple-500"><span class="font-medium">C. Cách thức chèn thêm
+                                    hình ảnh vào trang chiếu.</span></label>
+                            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="q4"
+                                    class="w-5 h-5 text-purple-500"><span class="font-medium">D. Cách thức tạo dấu gạch
+                                    đầu dòng.</span></label>
+                        </div>
+                    </div>
+                    <div class="bg-pink-50 p-4 rounded-xl border border-pink-200">
+                        <p class="font-bold text-lg mb-2">Câu 5: Để tạo hiệu ứng chuyển trang, em cần tìm các nút lệnh
+                            trên dải lệnh (Tab) nào?</p>
+                        <div class="grid grid-cols-4 gap-2 pl-4">
+                            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="q5"
+                                    class="w-5 h-5 text-pink-500"><span class="font-medium">A. Home</span></label>
+                            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="q5"
+                                    class="w-5 h-5 text-pink-500"><span class="font-medium">B. Insert</span></label>
+                            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="q5"
+                                    class="w-5 h-5 text-pink-500"><span class="font-medium">C.
+                                    Transitions</span></label>
+                            <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="q5"
+                                    class="w-5 h-5 text-pink-500"><span class="font-medium">D. Design</span></label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-8">
+                <div class="flex items-center gap-3 mb-4">
+                    <span
+                        class="bg-green-500 text-white rounded-full w-10 h-10 flex items-center justify-center text-xl font-bold heading-font">II</span>
+                    <h3 class="text-2xl font-bold text-green-600 heading-font uppercase">Thử Tài Nối Đúng</h3>
+                </div>
+                <p class="italic text-gray-600 mb-4 font-semibold"><i class="fas fa-magic text-purple-500 mr-2"></i>Em
+                    hãy nối tên các nút lệnh ở cột A với chức năng tương ứng của chúng ở cột B. (3 điểm)</p>
+
+                <div class="bg-white border-2 border-green-300 rounded-xl overflow-hidden shadow-sm">
+                    <table class="w-full text-lg">
+                        <thead class="bg-green-100 text-green-800">
+                            <tr>
+                                <th class="py-3 px-4 text-left w-2/5">Cột A (Nút lệnh / Thao tác)</th>
+                                <th class="py-3 px-4 text-center w-1/5">Nối</th>
+                                <th class="py-3 px-4 text-left w-2/5">Cột B (Chức năng)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-green-100 font-medium">
+                            <tr class="hover:bg-green-50">
+                                <td class="py-4 px-4">1. Nút lệnh <b>Insert -> Pictures</b> <i
+                                        class="fas fa-image text-blue-500 ml-1"></i></td>
+                                <td class="py-4 px-4 text-center text-green-600 font-bold">1 - ........</td>
+                                <td class="py-4 px-4">A. Tạo danh sách có dấu gạch đầu dòng.</td>
+                            </tr>
+                            <tr class="hover:bg-green-50">
+                                <td class="py-4 px-4">2. Nút lệnh <b>Bullets</b> <i
+                                        class="fas fa-list-ul text-orange-500 ml-1"></i></td>
+                                <td class="py-4 px-4 text-center text-green-600 font-bold">2 - ........</td>
+                                <td class="py-4 px-4">B. Chèn hình ảnh vào trang chiếu.</td>
+                            </tr>
+                            <tr class="hover:bg-green-50">
+                                <td class="py-4 px-4">3. Phím <b>Caps Lock</b> trên bàn phím <i
+                                        class="fas fa-keyboard text-gray-500 ml-1"></i></td>
+                                <td class="py-4 px-4 text-center text-green-600 font-bold">3 - ........</td>
+                                <td class="py-4 px-4">C. Viết hoa tất cả các chữ cái khi gõ.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="page-break mb-8">
+                <div class="flex items-center gap-3 mb-4">
+                    <span
+                        class="bg-blue-500 text-white rounded-full w-10 h-10 flex items-center justify-center text-xl font-bold heading-font">III</span>
+                    <h3 class="text-2xl font-bold text-blue-600 heading-font uppercase">Điền Từ Thích Hợp</h3>
+                </div>
+                <p class="italic text-gray-600 mb-4 font-semibold"><i
+                        class="fas fa-lightbulb text-yellow-400 mr-2"></i>Em hãy chọn các từ trong khung dưới đây để
+                    điền vào chỗ chấm sao cho đúng nhé: (2 điểm)</p>
+
+                <div class="flex justify-center gap-4 mb-6">
+                    <div
+                        class="bg-yellow-100 border-2 border-yellow-400 text-yellow-800 font-bold py-2 px-6 rounded-full shadow-sm text-lg">
+                        hiệu ứng</div>
+                    <div
+                        class="bg-yellow-100 border-2 border-yellow-400 text-yellow-800 font-bold py-2 px-6 rounded-full shadow-sm text-lg">
+                        hình ảnh</div>
+                    <div
+                        class="bg-yellow-100 border-2 border-yellow-400 text-yellow-800 font-bold py-2 px-6 rounded-full shadow-sm text-lg">
+                        ngắn gọn</div>
+                    <div
+                        class="bg-yellow-100 border-2 border-yellow-400 text-yellow-800 font-bold py-2 px-6 rounded-full shadow-sm text-lg">
+                        gạch đầu dòng</div>
+                </div>
+
+                <div
+                    class="bg-blue-50 p-6 rounded-2xl border-2 border-blue-200 text-lg leading-loose text-justify shadow-inner">
+                    Để bài trình chiếu trở nên sinh động và hấp dẫn người xem, em không nên viết chữ quá nhiều. Nội dung
+                    trên trang chiếu cần (1)
+                    <span
+                        class="inline-block border-b-2 border-dotted border-blue-500 w-32 text-center text-blue-600 font-bold">.......................</span>
+                    và nên sử dụng dấu (2)
+                    <span
+                        class="inline-block border-b-2 border-dotted border-blue-500 w-32 text-center text-blue-600 font-bold">.......................</span>
+                    để liệt kê các ý. Ngoài ra, em nên chèn thêm (3)
+                    <span
+                        class="inline-block border-b-2 border-dotted border-blue-500 w-32 text-center text-blue-600 font-bold">.......................</span>
+                    minh hoạ và sử dụng các (4)
+                    <span
+                        class="inline-block border-b-2 border-dotted border-blue-500 w-32 text-center text-blue-600 font-bold">.......................</span>
+                    chuyển trang một cách hợp lý.
+                </div>
+            </div>
+
+            <div class="mt-12 border-4 border-dashed border-rose-300 bg-rose-50 rounded-2xl p-6 relative">
+                <div
+                    class="absolute -top-5 left-6 bg-white px-4 py-1 rounded-full border-2 border-rose-300 text-rose-500 font-bold text-lg flex items-center gap-2">
+                    <i class="fas fa-heart"></i> Nhận xét của Thầy/Cô
+                </div>
+                <div class="mt-4 space-y-8">
+                    <div class="border-b-2 border-dotted border-rose-300 w-full"></div>
+                    <div class="border-b-2 border-dotted border-rose-300 w-full"></div>
+                    <div class="border-b-2 border-dotted border-rose-300 w-full"></div>
+                </div>
+                <div class="absolute bottom-2 right-4 text-4xl opacity-50">
+                    <i class="fas fa-smile text-rose-400"></i>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>
